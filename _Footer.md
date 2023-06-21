@@ -1,0 +1,1 @@
+https://github.com/Marc2939/star/wiki
